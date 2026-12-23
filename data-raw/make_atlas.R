@@ -26,7 +26,7 @@ atlases <- create_wholebrain_from_volume(
   input_lut = lut_file,
   atlas_name = "mars",
   output_dir = "data-raw/mars",
-  labels = list(
+  force_type = list(
     cortical = c(
       "Left_Isthmus_Cingulate_Cortex(BA_30)",
       "Right_Isthmus_Cingulate_Cortex(BA_30)"
@@ -63,8 +63,8 @@ atlases <- create_wholebrain_from_volume(
 # axial_2 (14 regions, 39% of the panel), coronal_2 (12, 44%) and
 # sagittal_left (8, 47%). The three together still draw all 14.
 .mars_subcortical <- atlases$subcortical |>
-  atlas_simplify(keep = 0.5, labels = "^cortex") |>
-  atlas_smooth(smoothness = 0.35, labels = "^cortex", method = "chaikin") |>
+  atlas_simplify(keep = 0.5, pattern = "^cortex") |>
+  atlas_smooth(smoothness = 0.35, pattern = "^cortex", method = "chaikin") |>
   atlas_simplify(keep = 0.25, exclude = "^cortex") |>
   atlas_smooth(smoothness = 0.4, exclude = "^cortex") |>
   atlas_view_keep(c("axial_2", "coronal_2", "sagittal_left"))
