@@ -10,7 +10,7 @@
 [![r-universe](https://ggseg.r-universe.dev/badges/ggsegMars.png)](https://ggseg.r-universe.dev/ggsegMars)
 <!-- badges: end -->
 
-MarsAtlas cortical and subcortical parcellation for the ggseg ecosystem.
+MarsAtlas cortical and subcortical parcellation for the ggsegverse.
 
 ## Installation
 
