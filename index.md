@@ -1,6 +1,6 @@
 # ggsegMars
 
-MarsAtlas cortical and subcortical parcellation for the ggseg ecosystem.
+MarsAtlas cortical and subcortical parcellation for the ggsegverse.
 
 ## Installation
 

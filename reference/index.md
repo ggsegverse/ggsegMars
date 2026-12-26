@@ -4,7 +4,7 @@
 
 Brain atlases bundled in this package
 
-- [`marsatlas_cortical()`](https://ggseg.github.io/ggsegMars/reference/marsatlas_cortical.md)
+- [`mars_cortical()`](https://ggseg.github.io/ggsegMars/reference/mars_cortical.md)
   : MarsAtlas Cortical Parcellation
-- [`marsatlas_subcortical()`](https://ggseg.github.io/ggsegMars/reference/marsatlas_subcortical.md)
+- [`mars_subcortical()`](https://ggseg.github.io/ggsegMars/reference/mars_subcortical.md)
   : MarsAtlas Subcortical Structures

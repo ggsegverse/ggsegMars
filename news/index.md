@@ -1,5 +1,16 @@
 # Changelog
 
+## ggsegMars 2.0.0
+
+- Both atlases are rebuilt with the current ggseg.extra pipeline as S7
+  `ggseg_atlas` objects; `$` access no longer works, use the
+  ggseg.formats accessors. `region` follows the label/region/display
+  contract and `display` keeps the source spelling. Requires
+  ggseg.formats \>= 0.0.4.9073
+- The subcortical backdrop is the `aseg` cortical ribbon
+  (`context_opts = list(silhouette = "aseg")`); the lateral sagittal
+  view is dropped, `axial_2` and `coronal_2` draw all 14 structures
+
 ## ggsegMars 1.0.2
 
 - Atlas 2D geometry migrated to the sf-optional `brain_polygons` format
