@@ -25,3 +25,12 @@ marsatlas_subcortical()
 ## Value
 
 The renamed atlas, identical to what the new name returns.
+
+## Examples
+
+``` r
+if (FALSE) { # \dontrun{
+marsatlas_cortical()
+marsatlas_subcortical()
+} # }
+```
