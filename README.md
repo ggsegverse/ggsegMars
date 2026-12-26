@@ -40,6 +40,8 @@ library(ggseg)
 library(ggsegMars)
 
 plot(marsatlas_cortical())
+#> Warning: `marsatlas_cortical()` was deprecated in ggsegMars 1.1.0.
+#> ℹ Please use `mars_cortical()` instead.
 ```
 
 <img src="man/figures/README-cortical-1.png" style="width:100.0%" />
@@ -48,6 +50,8 @@ plot(marsatlas_cortical())
 
 ``` r
 plot(marsatlas_subcortical())
+#> Warning: `marsatlas_subcortical()` was deprecated in ggsegMars 1.1.0.
+#> ℹ Please use `mars_subcortical()` instead.
 ```
 
 <img src="man/figures/README-subcortical-1.png" style="width:100.0%" />
