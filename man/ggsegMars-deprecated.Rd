@@ -26,4 +26,10 @@ alone:
 
 The old names still return the same atlas, with a warning.
 }
+\examples{
+\dontrun{
+marsatlas_cortical()
+marsatlas_subcortical()
+}
+}
 \keyword{internal}
