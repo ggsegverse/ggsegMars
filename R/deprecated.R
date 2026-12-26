@@ -15,6 +15,11 @@
 #' @return The renamed atlas, identical to what the new name returns.
 #' @name ggsegMars-deprecated
 #' @keywords internal
+#' @examples
+#' \dontrun{
+#' marsatlas_cortical()
+#' marsatlas_subcortical()
+#' }
 NULL
 
 #' @rdname ggsegMars-deprecated
