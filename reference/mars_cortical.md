@@ -28,7 +28,7 @@ parcellation atlas for functional mapping.
 ## See also
 
 Other ggseg_atlases:
-[`mars_subcortical()`](https://ggseg.github.io/ggsegMars/reference/mars_subcortical.md)
+[`mars_subcortical()`](https://ggsegverse.github.io/ggsegMars/reference/mars_subcortical.md)
 
 ## Examples
 

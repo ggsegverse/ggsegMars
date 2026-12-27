@@ -7,10 +7,10 @@ ggsegverse package does. The atlases are now named after the
 parcellation alone:
 
 - `marsatlas_cortical()` is now
-  [`mars_cortical()`](https://ggseg.github.io/ggsegMars/reference/mars_cortical.md)
+  [`mars_cortical()`](https://ggsegverse.github.io/ggsegMars/reference/mars_cortical.md)
 
 - `marsatlas_subcortical()` is now
-  [`mars_subcortical()`](https://ggseg.github.io/ggsegMars/reference/mars_subcortical.md)
+  [`mars_subcortical()`](https://ggsegverse.github.io/ggsegMars/reference/mars_subcortical.md)
 
 The old names still return the same atlas, with a warning.
 
