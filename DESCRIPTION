@@ -24,9 +24,10 @@ Suggests:
     rmarkdown,
     testthat (>= 3.0.0),
     vdiffr
-URL: https://github.com/ggsegverse/ggsegMars
+URL: https://ggsegverse.github.io/ggsegMars/, https://github.com/ggsegverse/ggsegMars
 BugReports: https://github.com/ggsegverse/ggsegMars/issues
 Roxygen: list(markdown = TRUE)
 Config/testthat/edition: 3
 LazyData: true
 Config/roxygen2/version: 8.1.1
+Config/Needs/website: ggsegverse/ggseg.docs
