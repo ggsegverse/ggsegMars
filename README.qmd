@@ -21,7 +21,7 @@ knitr::opts_chunk$set(
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/ggsegverse/ggsegMars/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegMars/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggseg.r-universe.dev/badges/ggsegMars)](https://ggseg.r-universe.dev/ggsegMars)
+[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegMars)](https://ggsegverse.r-universe.dev/ggsegMars)
 <!-- badges: end -->
 
 MarsAtlas cortical and subcortical parcellation for the ggsegverse.
@@ -29,13 +29,13 @@ MarsAtlas cortical and subcortical parcellation for the ggsegverse.
 ## Installation
 
 We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
 
 ```{r}
 #| label: install-r-universe
 #| eval: false
 options(repos = c(
-  ggseg = "https://ggseg.r-universe.dev",
+  ggsegverse = "https://ggsegverse.r-universe.dev",
   CRAN = "https://cloud.r-project.org"
 ))
 
