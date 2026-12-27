@@ -37,6 +37,7 @@ pak::pak("ggsegverse/ggsegMars")
 
 ``` r
 library(ggseg)
+library(ggseg.formats)
 library(ggsegMars)
 
 plot(marsatlas_cortical())
