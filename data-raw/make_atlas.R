@@ -45,7 +45,7 @@ atlases <- create_wholebrain_from_volume(
   input_lut = lut,
   atlas_name = "mars",
   output_dir = "data-raw/mars",
-  labels = list(
+  force_type = list(
     cortical = c(
       "Left_Isthmus_Cingulate_Cortex(BA_30)",
       "Right_Isthmus_Cingulate_Cortex(BA_30)"
@@ -79,8 +79,8 @@ atlases <- create_wholebrain_from_volume(
 # were mostly backdrop, and the lateral sagittal one cut the ribbon into
 # islands.
 .mars_subcortical <- atlases$subcortical |>
-  atlas_simplify(keep = 0.5, labels = context()) |>
-  atlas_smooth(smoothness = 0.35, labels = context(), method = "chaikin") |>
+  atlas_simplify(keep = 0.5, pattern = context()) |>
+  atlas_smooth(smoothness = 0.35, pattern = context(), method = "chaikin") |>
   atlas_simplify(keep = 0.25, exclude = context()) |>
   atlas_smooth(smoothness = 0.4, exclude = context()) |>
   atlas_view_keep(c("axial_2", "coronal_2"))
