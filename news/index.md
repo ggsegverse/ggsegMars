@@ -1,5 +1,9 @@
 # Changelog
 
+## ggsegMars 2.0.1
+
+- The package describes itself as part of the ggsegverse
+
 ## ggsegMars 2.0.0
 
 - Both atlases are rebuilt with the current ggseg.extra pipeline as S7
